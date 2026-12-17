@@ -1,0 +1,7 @@
+supplier_id,name,phone,email
+S001,Adidas Vertrieb GmbH,030-5547812,bestellung@adidas-vertrieb.example.com
+S002,Nike Europe Wholesale,030-2298431,orders@nike-wholesale.example.com
+S003,Racket and Ball Trading,030-7716025,info@racketandball.example.com
+S004,Decathlon Business Sales,030-4403976,b2b@decathlon-sales.example.com
+S005,Peak Sports Distribution,030-9981234,orders@peaksports.example.com
+S006,Puma Distribution Nord,030-3350467,handel@puma-nord.example.com

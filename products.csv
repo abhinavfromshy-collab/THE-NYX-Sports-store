@@ -1,0 +1,16 @@
+item_id,name,category,brand,price,quantity,reorder_level,supplier_id
+P001,Football Size 5,Football,Adidas,24.99,10,5,S001
+P002,Running Shoes Pegasus,Running,Nike,89.9,3,5,S002
+P003,Tennis Racket Pro,Tennis,Wilson,59.5,8,4,S003
+P004,Yoga Mat 6mm,Fitness,Decathlon,15.0,20,8,S004
+P005,Basketball Size 7,Basketball,Spalding,29.99,2,4,S003
+P006,Training Shorts,Apparel,Nike,27.5,15,6,S002
+P007,Goalkeeper Gloves,Football,Adidas,34.9,4,4,S001
+P008,Dumbbell Set 10kg,Fitness,Nyx,39.0,6,3,S005
+P009,Cycling Helmet,Cycling,Giro,64.0,5,3,S005
+P010,Swimming Goggles,Swimming,Speedo,12.99,18,6,S004
+P011,Yonex Mavis 350 Shuttlecocks 6 Pack,Badminton,Yonex,13.8,1,5,S003
+P012,Nyx Steel Water Bottle 750ml,Accessories,Nyx,11.9,28,10,S005
+P013,Puma Football Socks,Apparel,Puma,8.95,31,12,S006
+P014,Nyx Resistance Bands Set,Fitness,Nyx,12.5,9,6,S005
+P015,Head Padel Racket,Padel,Head,99.0,2,2,S003

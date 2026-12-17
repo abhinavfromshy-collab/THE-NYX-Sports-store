@@ -1,0 +1,17 @@
+NYX SPORTS STORE - SALES REPORT
+Created on 2026-12-17
+
+SA001 | 2026-11-28 | P001 | 2 x EUR 22.95 | Discount: 0.0% | Total: EUR 45.90
+SA002 | 2026-11-30 | P002 | 1 x EUR 129.99 | Discount: 0.0% | Total: EUR 129.99
+SA003 | 2026-12-02 | P004 | 3 x EUR 17.99 | Discount: 10.0% | Total: EUR 48.57
+SA004 | 2026-12-04 | P006 | 2 x EUR 29.95 | Discount: 0.0% | Total: EUR 59.90
+SA005 | 2026-12-05 | P012 | 4 x EUR 11.90 | Discount: 0.0% | Total: EUR 47.60
+SA006 | 2026-12-07 | P009 | 1 x EUR 54.95 | Discount: 5.0% | Total: EUR 52.20
+SA007 | 2026-12-09 | P010 | 2 x EUR 16.49 | Discount: 0.0% | Total: EUR 32.98
+SA008 | 2026-12-11 | P013 | 6 x EUR 8.95 | Discount: 15.0% | Total: EUR 45.64
+SA009 | 2026-12-13 | P008 | 1 x EUR 44.00 | Discount: 0.0% | Total: EUR 44.00
+SA010 | 2026-12-15 | P003 | 1 x EUR 189.00 | Discount: 0.0% | Total: EUR 189.00
+SA011 | 2026-12-17 | P001 | 2 x EUR 24.99 | Discount: 10.0% | Total: EUR 44.98
+
+Number of sales: 11
+Total revenue: EUR 740.76
